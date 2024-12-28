@@ -1,5 +1,5 @@
 
-|          | Deep Sleep | Deep Sleep  | Light Sleep | Light Sleep | Modem Sleep | No Sleep   |
+| Processor| Deep Sleep | Deep Sleep  | Light Sleep | Light Sleep | Modem Sleep | No Sleep   |
 |          | Pin Wakeup | Time Wakeup | Pin Sleep   | Time Wakeup |             |            |
 |----------|------------|-------------|-------------|-------------|-------------|------------|
 |ESP32     | not tested | not tested  | not tested  | not tested  | not tested  | not tested | 
